@@ -1,0 +1,24 @@
+{
+  "name": "apkstudio-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper for any website using Playwright MCP",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "web-scraping",
+    "mcp",
+    "firecrawl"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "express": "^5.1.0",
+    "playwright": "^1.55.0",
+    "puppeteer": "^24.18.0"
+  }
+}
